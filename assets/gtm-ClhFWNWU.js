@@ -1,0 +1,1 @@
+import{_t as e}from"./useAuthStore-B7sCojnp.js";var t=typeof window<`u`&&!1,n=()=>(window.dataLayer=window.dataLayer||[],window.dataLayer),r=e=>{if(t)try{n().push(e)}catch{}},i=t=>{r({event:`page_view`,page_path:e(`${t.pathname}${t.search}${t.hash}`),page_location:e(window.location.href),page_title:document.title})};export{i as n,r as t};

@@ -1,0 +1,1 @@
+import{b as e}from"./useAuthStore-B7sCojnp.js";import t from"./BillingPage-Do3xTyqY.js";var n=e();function r(){return(0,n.jsx)(`div`,{className:`h-full min-h-0 min-w-0 overflow-auto bg-(--surface-default)`,children:(0,n.jsx)(t,{})})}export{r as default};

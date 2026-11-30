@@ -1,0 +1,1 @@
+import{nt as e}from"./guardian-DlBfNszU.js";function t(t){return t?.user_type===e.STUDENT||t?.user_type===e.SCHOOL_STUDENT||t?.user_type===e.INDEPENDENT_STUDENT}function n(t){return t?.user_type===e.INDEPENDENT_STUDENT}export{t as n,n as t};
