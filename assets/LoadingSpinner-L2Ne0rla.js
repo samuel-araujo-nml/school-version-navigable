@@ -1,0 +1,1 @@
+import{b as e}from"./useAuthStore-CKPXCzBu.js";var t=e(),n=({label:e})=>(0,t.jsxs)(`div`,{className:`flex items-center justify-center min-h-screen`,role:e?`status`:void 0,children:[(0,t.jsx)(`div`,{className:`animate-spin rounded-full h-8 w-8 border-b-2 border-primary`}),e&&(0,t.jsx)(`span`,{className:`sr-only`,children:e})]});export{n as t};

@@ -1,1 +1,0 @@
-import{t as e}from"./guardianStudentTrialEligibility-B0zxLb-W.js";function t(t,n){return e(t)||n.hasCredits?!0:n.apiGrantedAccess===!0}export{t};

@@ -1,1 +1,0 @@
-import{b as e}from"./useAuthStore-B7sCojnp.js";import{t}from"./utils-Be2S-aCB.js";var n=e();function r({children:e,className:r}){return(0,n.jsx)(`p`,{role:`alert`,className:t(`rounded-md border border-red-400 bg-red-100 p-3 text-xs text-red-700`,r),children:e})}export{r as t};

@@ -1,0 +1,1 @@
+import{R as e,nt as t,rt as n}from"./guardian-Wexdz-Fg.js";function r(t){return!t||t.has_subscription===!0?!1:t.account_type===e.FREE}function i(e){if(!n.useCheckoutFlowV2()||e?.user_type!==t.GUARDIAN||r(e)||e.signup_flow_version===`v3`)return!1;let i=e;return i.has_subscription!==!0&&i.used_trial!==!0}export{i as n,r as t};
