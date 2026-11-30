@@ -1,0 +1,59 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/school-version-navigable/teacher/home?walkthrough=true",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/school-version-navigable/assets/:path*",
+      "destination": "/assets/:path*"
+    },
+    {
+      "source": "/school-version-navigable/img/:path*",
+      "destination": "/img/:path*"
+    },
+    {
+      "source": "/school-version-navigable/manifest.json",
+      "destination": "/manifest.json"
+    },
+    {
+      "source": "/school-version-navigable/favicon.ico",
+      "destination": "/favicon.ico"
+    },
+    {
+      "source": "/school-version-navigable/apple-touch-icon.png",
+      "destination": "/apple-touch-icon.png"
+    },
+    {
+      "source": "/school-version-navigable/logo192.png",
+      "destination": "/logo192.png"
+    },
+    {
+      "source": "/school-version-navigable/logo512.png",
+      "destination": "/logo512.png"
+    },
+    {
+      "source": "/school-version-navigable/logo-bimi.svg",
+      "destination": "/logo-bimi.svg"
+    },
+    {
+      "source": "/school-version-navigable/robots.txt",
+      "destination": "/robots.txt"
+    },
+    {
+      "source": "/school-version-navigable",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/school-version-navigable/",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/school-version-navigable/:path*",
+      "destination": "/404.html"
+    }
+  ]
+}
