@@ -1,0 +1,1 @@
+function e(){try{localStorage.setItem(`neomind.studentWelcomeComplete`,`1`)}catch{}}export{e as t};

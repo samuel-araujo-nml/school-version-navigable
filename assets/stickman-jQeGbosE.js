@@ -1,0 +1,1 @@
+var e=`/school-version-navigable/assets/lily-Dm3PRo25.png`,t=`/school-version-navigable/assets/kayla-DaAWu7Yz.png`,n=`/school-version-navigable/assets/stickman-xvaMDYQI.png`;export{t as n,e as r,n as t};

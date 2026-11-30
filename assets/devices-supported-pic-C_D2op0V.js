@@ -1,0 +1,1 @@
+var e=`/school-version-navigable/assets/devices-supported-pic-DWLMR9Gk.png`;export{e as t};

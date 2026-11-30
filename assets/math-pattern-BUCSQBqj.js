@@ -1,0 +1,1 @@
+var e=`/school-version-navigable/assets/math-pattern-mJqppXhu.svg`;export{e as t};

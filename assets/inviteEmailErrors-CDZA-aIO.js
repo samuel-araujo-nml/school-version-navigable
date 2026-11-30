@@ -1,0 +1,1 @@
+function e(e){return e.trim().toLowerCase().includes(`user with this email already exists`)}function t(e){return e.trim().toLowerCase().includes(`a pending invite already exists for this email`)}function n(e){return e.trim().toLowerCase().includes(`maximum of 10 students per guardian`)}export{n,t as r,e as t};

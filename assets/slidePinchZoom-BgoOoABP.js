@@ -1,0 +1,1 @@
+function e(e,t){return Math.hypot(e.clientX-t.clientX,e.clientY-t.clientY)}function t(e){return Math.min(3,Math.max(1,e))}export{e as n,t};

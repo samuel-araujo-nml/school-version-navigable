@@ -1,0 +1,1 @@
+var e=`ait.sharedLessonIntent`,t=t=>{try{sessionStorage.setItem(e,t)}catch{}},n=()=>{try{return sessionStorage.getItem(e)}catch{return null}},r=()=>{try{let t=sessionStorage.getItem(e);return sessionStorage.removeItem(e),t}catch{return null}};export{t as n,r,n as t};

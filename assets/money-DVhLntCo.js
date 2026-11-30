@@ -1,0 +1,1 @@
+function e(e,t,n){return new Intl.NumberFormat(n,{style:`currency`,currency:t.toUpperCase(),minimumFractionDigits:2,maximumFractionDigits:2}).formatToParts(e).map(e=>e.value).join(``)}export{e as t};

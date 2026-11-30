@@ -1,0 +1,1 @@
+import{c as e,f as t,p as n,s as r}from"./format-Cb7wKIng.js";function i(e,r,i){let a=t(e,i?.in);return isNaN(r)?n(i?.in||e,NaN):(r&&a.setDate(a.getDate()+r),a)}function a(t,n,i){let[a,o]=e(i?.in,t,n);return+r(a)==+r(o)}export{i as n,a as t};

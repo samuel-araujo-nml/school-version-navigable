@@ -1,0 +1,1 @@
+function e(e){if(e.preHomeLiberated)return{type:`path`,path:e.homePath};if(e.returnTo===e.homePath||e.returnTo===e.welcomePath)return{type:`path`,path:e.returnTo};let t=window.history.state?.idx;return typeof t==`number`&&t>0?{type:`history`}:{type:`path`,path:e.welcomePath}}export{e as t};

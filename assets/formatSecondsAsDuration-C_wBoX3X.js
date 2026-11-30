@@ -1,0 +1,1 @@
+var e=3600,t=86400;function n(n){let r=Math.max(0,Math.floor(n));if(r<e)return`${Math.floor(r/60)}min`;if(r<=t){let t=Math.floor(r/e),n=Math.floor(r%e/60);return n===0?`${t}h`:`${t}h${n}min`}let i=Math.floor(r/t),a=Math.floor(r%t/e);return a===0?`${i}d`:`${i}d${a}h`}export{n as t};

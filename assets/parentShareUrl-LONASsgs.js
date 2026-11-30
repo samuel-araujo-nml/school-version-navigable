@@ -1,0 +1,1 @@
+function e(){return`${`https://app.neomindlearning.com`.replace(/\/+$/,``)}/parent/choose-plan`}export{e as t};

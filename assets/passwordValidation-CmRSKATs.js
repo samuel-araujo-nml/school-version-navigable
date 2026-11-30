@@ -1,0 +1,1 @@
+var e=e=>({minLength:e.length>=8,maxLength:e.length<=30,hasLetter:/[a-z]/.test(e),hasNumber:/\d/.test(e),hasCapital:/[A-Z]/.test(e),hasSpecial:/[!@#$%^&*(),.?":{}|<>]/.test(e)});function t(e){return e.length>=8&&e.length<=15&&new Set(e).size>=2}export{e as n,t};

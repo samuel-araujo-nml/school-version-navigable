@@ -1,0 +1,1 @@
+function e(e){if(!e?.publishable_key?.trim())return!1;let t=!!e.client_secret?.trim(),n=!!e.customer_session_client_secret?.trim();return t||n}function t(e){let t=e.client_secret?.trim(),n=e.publishable_key?.trim();return!t||!n?null:{client_secret:t,publishable_key:n,customer_session_client_secret:e.customer_session_client_secret??null}}export{t as n,e as t};

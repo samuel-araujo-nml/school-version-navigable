@@ -1,0 +1,1 @@
+var e=`/school-version-navigable/assets/bg-1920-LYBezhHh.webp`;export{e as t};
