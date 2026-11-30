@@ -1,1 +1,0 @@
-import{ct as e,ot as t,st as n}from"./useAuthStore-DFO7S1WN.js";var r=e()(n(e=>({origin:null,setOrigin:t=>e({origin:t}),clearOrigin:()=>e({origin:null})}),{name:`parent-meetup-origin`,storage:t(()=>sessionStorage)}));export{r as t};

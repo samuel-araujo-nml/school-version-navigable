@@ -1,1 +1,0 @@
-import{b as e}from"./useAuthStore-DFO7S1WN.js";import{LearningStatsPage as t}from"./LearningStatsPage-DIoYp4X4.js";var n=e(),r=()=>(0,n.jsx)(`div`,{className:`h-full min-h-0 min-w-0 overflow-hidden bg-(--surface-default)`,children:(0,n.jsx)(t,{view:`student`})});export{r as StudentLearningStatsPage};

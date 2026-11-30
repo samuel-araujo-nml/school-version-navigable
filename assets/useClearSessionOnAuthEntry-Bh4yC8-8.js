@@ -1,1 +1,0 @@
-import{a as e}from"./rolldown-runtime-sJBDdmOt.js";import{lt as t,t as n}from"./useAuthStore-DFO7S1WN.js";var r=e(t());function i(){let e=n(e=>e.logout);(0,r.useEffect)(()=>{e()},[e])}export{i as t};
