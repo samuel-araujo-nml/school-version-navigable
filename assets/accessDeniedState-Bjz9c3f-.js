@@ -1,1 +1,0 @@
-import{nt as e}from"./guardian-Wexdz-Fg.js";var t=e=>({targetUserType:e}),n=t=>{let n=t?.targetUserType;return Object.values(e).find(e=>e===n)};export{n,t};

@@ -1,1 +1,0 @@
-import{b as e}from"./useAuthStore-CKPXCzBu.js";import t from"./BillingPage-DP-oslLd.js";var n=e();function r(){return(0,n.jsx)(`div`,{className:`h-full min-h-0 min-w-0 overflow-auto bg-(--surface-default)`,children:(0,n.jsx)(t,{})})}export{r as default};

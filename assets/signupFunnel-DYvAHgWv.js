@@ -1,1 +1,0 @@
-import{gt as e}from"./useAuthStore-CKPXCzBu.js";import{t}from"./gtm-BCb7D0Kc.js";function n(n){e(n)&&t({event:n})}export{n as t};

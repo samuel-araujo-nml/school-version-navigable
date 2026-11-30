@@ -1,0 +1,1 @@
+import{L as e,nt as t,tt as n}from"./guardian-BzX1ieq1.js";function r(t){return!t||t.has_subscription===!0?!1:t.account_type===e.FREE}function i(e){if(!t.useCheckoutFlowV2()||e?.user_type!==n.GUARDIAN||r(e)||e.signup_flow_version===`v3`)return!1;let i=e;return i.has_subscription!==!0&&i.used_trial!==!0}export{i as n,r as t};

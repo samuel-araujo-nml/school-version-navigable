@@ -1,1 +1,0 @@
-import{a as e}from"./rolldown-runtime-sJBDdmOt.js";import{b as t,lt as n}from"./useAuthStore-CKPXCzBu.js";var r=e(n()),i=t(),a=(0,r.createContext)(!1);function o({children:e}){return(0,i.jsx)(a.Provider,{value:!0,children:e})}function s(){return(0,r.useContext)(a)}export{s as n,o as t};
